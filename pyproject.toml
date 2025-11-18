@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling>=1.0.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tui-textual-file-explorer"
+version = "0.1.0"
+description = "Минимальный TUI-проводник на Textual"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Your Name", email = "you@example.com" },
+]
+keywords = ["textual", "tui", "file explorer"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Environment :: Console",
+  "Environment :: Console :: Curses",
+  "Intended Audience :: Developers",
+]
+
+dependencies = [
+  "textual>=6.6.0",
+]
+
+[project.scripts]
+"tui-file-explorer" = "app:main"
